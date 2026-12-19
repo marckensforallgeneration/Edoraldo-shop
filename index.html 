@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELDORADO SHOP LAKAY</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  padding-bottom:90px;
+  font-family:Arial,sans-serif;
+  background:#f2f3f5;
+  color:#14243a;
+}
+header{
+  background:white;
+  text-align:center;
+  padding:20px 15px 12px;
+}
+.logo{
+  font-size:28px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+.logo span{color:#b58a32}
+.tagline{
+  font-size:10px;
+  color:#888;
+  letter-spacing:1px;
+  margin-top:5px;
+}
+.search{
+  margin:15px auto 0;
+  max-width:600px;
+}
+.search input{
+  width:100%;
+  padding:14px;
+  border:1px solid #ddd;
+  border-radius:12px;
+  font-size:15px;
+  outline:none;
+}
+main{
+  max-width:700px;
+  margin:auto;
+  padding:15px;
+}
+.welcome{
+  background:#14243a;
+  color:white;
+  padding:25px 20px;
+  border-radius:16px;
+  margin-bottom:24px;
+}
+.welcome h2{margin:0 0 10px;font-size:22px}
+.welcome p{margin:0;color:#ddd}
+h3{margin:22px 0 14px}
+.category{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  margin-bottom:18px;
+  box-shadow:0 2px 8px #0000000b;
+}
+.category img{
+  display:block;
+  width:100%;
+  height:210px;
+  object-fit:cover;
+}
+.category-info{
+  padding:15px;
+}
+.category-info h3{margin:0 0 6px;font-size:19px}
+.category-info p{margin:0;color:#777;font-size:13px}
+.brands{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:12px;
+}
+.brand{
+  background:#edf0f4;
+  padding:9px 13px;
+  border-radius:8px;
+  font-size:13px;
+  font-weight:bold;
+}
+.section{
+  display:none;
+}
+.section.active{display:block}
+.info-box{
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  margin-top:15px;
+}
+.info-box p{color:#666}
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  display:flex;
+  justify-content:space-around;
+  background:white;
+  border-top:1px solid #ddd;
+  padding:10px 3px;
+  z-index:10;
+}
+.bottom-nav button{
+  border:0;
+  background:none;
+  color:#14243a;
+  font-size:12px;
+  padding:8px 5px;
+  cursor:pointer;
+}
+.bottom-nav button.active{
+  color:#b58a32;
+  font-weight:bold;
+}
+.bottom-nav span{
+  display:block;
+  font-size:20px;
+  margin-bottom:4px;
+}
+.empty{text-align:center;padding:35px 10px;color:#777}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ELDORADO</div>
+  <div class="logo"><span>SHOP LAKAY</span></div>
+  <div class="tagline">TOUT SA OU BEZWEN, YON SÈL KOTE</div>
+
+  <div class="search">
+    <input id="searchInput"
+      type="search"
+      placeholder="Chèche yon pwodwi..."
+      oninput="searchItems()">
+  </div>
+</header>
+
+<main>
+
+<!-- AKÈY -->
+<section id="Akèy" class="section active">
+
+  <div class="welcome">
+    <h2>BYENVINI NAN MAGAZEN NOU</h2>
+    <p>Tout sa ou bezwen, yon sèl kote.</p>
+    <p>Kalite, sèvis ak bon pwodwi pou tout moun.</p>
+  </div>
+
+  <h3>Kategori prensipal yo</h3>
+
+  <div class="category searchable">
+    <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=85" alt="Pwodwi Majik">
+    <div class="category-info">
+      <h3>Pwodwi Majik</h3>
+      <p>Bouji ak lòt pwodwi tradisyonèl.</p>
+    </div>
+  </div>
+
+  <div class="category searchable">
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=85" alt="Telefòn">
+    <div class="category-info">
+      <h3>Telefòn</h3>
+      <p>Chwazi mak telefòn ou prefere.</p>
+      <div class="brands">
+        <span class="brand">iPhone</span>
+        <span class="brand">Samsung</span>
+        <span class="brand">Tecno</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="category searchable">
+    <img src="https://images.unsplash.com/photo-1509391366360-2e959784bc59?auto=format&fit=crop&w=1000&q=85" alt="Pano Solèy">
+    <div class="category-info">
+      <h3>Pano Solèy</h3>
+      <p>Panno solèy, batri ak inverter.</p>
+    </div>
+  </div>
+
+  <div class="category searchable">
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85" alt="Konstriksyon">
+    <div class="category-info">
+      <h3>Konstriksyon</h3>
+      <p>Materyèl ak ekipman konstriksyon.</p>
+    </div>
+  </div>
+
+  <h3>Poukisa chwazi nou?</h3>
+  <div class="info-box">
+    <p>✓ Bon kalite</p>
+    <p>✓ Bon sèvis</p>
+    <p>✓ Plizyè kategori pwodwi</p>
+  </div>
+
+  <h3>Bezwen èd?</h3>
+  <div class="info-box">
+    <p>Kontakte nou pou plis enfòmasyon.</p>
+  </div>
+
+</section>
+
+<!-- KATEGORI -->
+<section id="Kategori" class="section">
+  <h2>Kategori nou yo</h2>
+  <div class="info-box">
+    <p>Pwodwi Majik</p>
+    <p>Telefòn — iPhone, Samsung, Tecno</p>
+    <p>Pano Solèy</p>
+    <p>Konstriksyon</p>
+  </div>
+</section>
+
+<!-- KAT -->
+<section id="Kat" class="section">
+  <h2>Kat mwen</h2>
+  <div class="empty">Panye ou poko gen pwodwi.</div>
+</section>
+
+<!-- FAVORI -->
+<section id="Favori" class="section">
+  <h2>Favori mwen</h2>
+  <div class="empty">Pwodwi ou renmen yo ap parèt isit la.</div>
+</section>
+
+<!-- INFO -->
+<section id="Info" class="section">
+  <h2>Kontakte nou</h2>
+  <div class="info-box">
+    <h3>WhatsApp Message:</h3>
+    <p>Ajoute nimewo WhatsApp ou la.</p>
+
+    <h3>Telefòn dirèk:</h3>
+    <p>Ajoute nimewo telefòn ou la.</p>
+
+    <h3>Email</h3>
+    <p>Ajoute adrès email ou la.</p>
+  </div>
+</section>
+
+</main>
+
+<nav class="bottom-nav">
+  <button class="active" onclick="showPage('Akèy',this)">
+    <span>⌂</span>Akèy
+  </button>
+  <button onclick="showPage('Kategori',this)">
+    <span>▦</span>Kategori
+  </button>
+  <button onclick="showPage('Kat',this)">
+    <span>▢</span>Kat
+  </button>
+  <button onclick="showPage('Favori',this)">
+    <span>♡</span>Favori
+  </button>
+  <button onclick="showPage('Info',this)">
+    <span>ⓘ</span>Info
+  </button>
+</nav>
+
+<script>
+function showPage(page,button){
+  document.querySelectorAll('.section').forEach(s=>{
+    s.classList.remove('active');
+  });
+
+  document.getElementById(page).classList.add('active');
+
+  document.querySelectorAll('.bottom-nav button').forEach(b=>{
+    b.classList.remove('active');
+  });
+
+  button.classList.add('active');
+  window.scrollTo(0,0);
+}
+
+function searchItems(){
+  const value=document.getElementById('searchInput')
+    .value.toLowerCase();
+
+  document.querySelectorAll('.searchable').forEach(item=>{
+    item.style.display=
+      item.innerText.toLowerCase().includes(value)
+      ? 'block':'none';
+  });
+}
+</script>
+
+</body>
+</html>
